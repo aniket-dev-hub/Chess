@@ -1,0 +1,29 @@
+body {
+    background-color: rgb(58, 57, 57);
+}
+
+#root {
+    display: flex;
+    flex-direction: column;
+    width: fit-content;
+    margin: auto;
+}
+
+.squareRow {
+
+    display: flex;
+
+}
+
+.square {
+    width: 100px;
+    height: 100px;
+}
+
+.white {
+    background-color: #eeeed2;
+}
+
+.black {
+    background-color: #30332e;
+}
